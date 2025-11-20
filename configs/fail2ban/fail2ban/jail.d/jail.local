@@ -1,0 +1,22 @@
+# Server Sorcery 101 - Fail2Ban Configuration
+# Using default configurations for general protection
+
+[DEFAULT]
+# Basic settings
+bantime = 3600
+findtime = 600
+maxretry = 3
+ignoreip = 127.0.0.1/8 ::1 172.20.0.0/16 10.0.0.0/8
+
+# Enable some basic protection jails that come with the container
+[sshd]
+enabled = false
+
+[nginx-http-auth]
+enabled = false
+
+[nginx-limit-req]
+enabled = false
+
+[nginx-botsearch]
+enabled = false
